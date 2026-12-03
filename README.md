@@ -21,10 +21,6 @@
   <a href="https://github.com/xbmc/xbmc/commits/master"><img alt="Commits" src="https://img.shields.io/github/commits-since/xbmc/xbmc/latest.svg?style=flat-square"></a>
 </p>
 
-<a href="https://play.google.com/store/apps/details?id=org.xbmc.kodi" target="_blank">
-  <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="80"/>
-</a>
-
 # Kodi on Samsung Tizen TV (WebAssembly)
 
 An experimental build of the WASM port packaged as a Tizen web application (`.wgt`).
